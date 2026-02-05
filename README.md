@@ -3,7 +3,7 @@ In this project there a three basic portions:
 1-admin
 2-customer
 3-staff
-so all these have different levels of authorizations like 
+so all these have different levels of authorizations:
 
 1-customer can :
 perform transaction and like that
